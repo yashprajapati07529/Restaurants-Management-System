@@ -1,0 +1,56 @@
+<footer class="mt-10 border-t border-slate-800 bg-slate-950 text-slate-300">
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 py-10 sm:px-6 md:grid-cols-[1.4fr_0.8fr_1fr] lg:px-8">
+    <section>
+      <a href="/" class="inline-flex items-center gap-3">
+        <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-400 text-xl text-slate-950" aria-hidden="true">🍴</span>
+        <span>
+          <span class="block text-base font-extrabold tracking-tight text-white">FoodDelivery</span>
+          <span class="block text-[9px] font-bold uppercase tracking-[0.18em] text-slate-400">Operations console</span>
+        </span>
+      </a>
+      <p class="mt-4 max-w-sm text-xs leading-6 text-slate-400">Manage customers, restaurants, menu items, orders, and delivery partners from one workspace.</p>
+      <div class="mt-5 flex flex-wrap gap-2 text-[10px] font-semibold">
+        <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-slate-300">Node.js</span>
+        <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-slate-300">Express</span>
+        <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-slate-300">MongoDB</span>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="text-[10px] font-bold uppercase tracking-[0.18em] text-slate-400">Workspace</h2>
+      <nav class="mt-4 grid gap-3 text-xs" aria-label="Footer workspace links">
+        <a class="transition hover:text-emerald-300" href="/">Overview</a>
+        <a class="transition hover:text-emerald-300" href="/?page=customers">Customers</a>
+        <a class="transition hover:text-emerald-300" href="/?page=restaurants">Restaurants</a>
+        <a class="transition hover:text-emerald-300" href="/?page=foods">Food menu</a>
+        <a class="transition hover:text-emerald-300" href="/?page=orders">Orders</a>
+        <a class="transition hover:text-emerald-300" href="/?page=delivery">Delivery partners</a>
+      </nav>
+    </section>
+
+    <section>
+      <h2 class="text-[10px] font-bold uppercase tracking-[0.18em] text-slate-400">System information</h2>
+      <dl class="mt-4 divide-y divide-white/10 overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] text-xs">
+        <div class="flex items-center justify-between gap-4 px-4 py-3">
+          <dt class="text-slate-400">Environment</dt>
+          <dd class="font-semibold text-slate-200"><%= String(typeof environment !== "undefined" ? environment : "Development").toUpperCase() %></dd>
+        </div>
+        <div class="flex items-center justify-between gap-4 px-4 py-3">
+          <dt class="text-slate-400">Version</dt>
+          <dd class="font-semibold text-slate-200">v1.0.0</dd>
+        </div>
+        <div class="flex items-center justify-between gap-4 px-4 py-3">
+          <dt class="text-slate-400">API base</dt>
+          <dd class="font-semibold text-emerald-300">/api/</dd>
+        </div>
+      </dl>
+    </section>
+  </div>
+
+  <div class="border-t border-white/10">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-3 px-4 py-4 text-[10px] sm:flex-row sm:items-center sm:px-6 lg:px-8">
+      <span class="text-slate-500">© <%= new Date().getFullYear() %> FoodDelivery. All rights reserved.</span>
+      <span class="inline-flex items-center gap-2 font-semibold text-emerald-300" data-footer-health><span aria-hidden="true">●</span> REST Service Running</span>
+    </div>
+  </div>
+</footer>
